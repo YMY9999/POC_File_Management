@@ -1,0 +1,6 @@
+@POC_File_Management_HostAddress = http://localhost:5161
+
+GET {{POC_File_Management_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
